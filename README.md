@@ -67,4 +67,3 @@ I build AI agents on business data: answers with sources, calculations done by t
 
 <a href="https://github.com/dhruvamakwana24">GitHub</a> · <a href="https://www.linkedin.com/in/dhruva-makwana-99731525b">LinkedIn</a> · <a href="https://medium.com/@Makwanadhruva">Medium</a> · <a href="https://instagram.com/asetria_24">Instagram</a>
 
-<p align="center"><sub>Dhruva Makwana · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dhruvamakwana24">GitSkins</a></sub></p>
