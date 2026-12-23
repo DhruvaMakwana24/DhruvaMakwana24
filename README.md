@@ -67,3 +67,7 @@ I build AI agents on business data: answers with sources, calculations done by t
 
 <a href="https://github.com/dhruvamakwana24">GitHub</a> · <a href="https://www.linkedin.com/in/dhruva-makwana-99731525b">LinkedIn</a> · <a href="https://medium.com/@Makwanadhruva">Medium</a> · <a href="https://instagram.com/asetria_24">Instagram</a>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <img src="banner-light.png" alt="banner">
+</picture>
